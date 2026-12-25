@@ -1,9 +1,6 @@
 <h1 align="center"> The Great Library </h1>
 
-<p align="center"><i>A Record of the Collection: Books</i></p>
-
-
-An interactive dashboard analysing publishing trends, book lengths, ratings and popularity using a book dataset from Kaggle.
+<p align="center"><i>An interactive dashboard analysing publishing trends, book lengths, ratings and popularity using a book dataset from Kaggle.</i></p>
 
 <img src="assets/dashboard_image.png" width="1000" alt="The Great Library Excel dashboard">
 
@@ -12,7 +9,7 @@ An interactive dashboard analysing publishing trends, book lengths, ratings and 
 
 <img src="assets/whimsical_book.png" width="45" align="left">
 
-## The Idea
+### THE IDEA
 
 The inspiration for The Great Library came from two of my hobbies: reading and creative writing. I had been attempting to write a series of mini fictional scenes where I worked as an archivist in a grand library.
 
@@ -20,7 +17,9 @@ When I found a book dataset on Kaggle, I thought it would be fun to analyse the 
 
 The project was meant to be quite simple. I wanted to practise the basics of data analysis without following a tutorial and see what I could create independently.
 
-**Project objectives**
+<img src="assets/Magnifying_glass.png" width="45" align="left">
+
+### THE PROJECT OBJECTIVES
 
 - Clean and organise the dataset.
 - Explore unique patterns and relationships between different characteristics of books.
@@ -28,13 +27,14 @@ The project was meant to be quite simple. I wanted to practise the basics of dat
 - Develop a design resembling an old library record.
 
 
-<img src="assets/Magnifying_glass.png" width="45" align="left">
+<img src="assets/checklist2.png" width="45" align="left">
 
-## Behind the Build
+### BEHIND THE BUILD
 
 Before analysing the data, I had to understand what I was actually working with. To do this, I looked at the different columns, filtered information and spent time learning the meaning of terms such as ISBNs.
 
-### Cleaning the data
+<details>
+<summary><strong><h3>Cleaning the data</strong></h3></summary>
 
 When it came to cleaning the dataset, there were a few mismatches.
 
@@ -50,6 +50,7 @@ When it came to cleaning the dataset, there were a few mismatches.
 One of the challenges was separating multiple authors. Some books had several authors listed within the same cell, which made analysing individual authors considerably more difficult.
 
 This was what led me to explore Power Query.
+</details>
 
 ### Analysing the data
 
@@ -73,7 +74,7 @@ To check my results, I compared the dashboard figures against my PivotTable tota
 
 <img src="assets/data_analysis.png" width="45" align="left">
 
-## The Finished Product
+### The Finished Product
 
 The dashboard consists of four KPIs, four charts, an interactive year slicer and a section called *Notes from the Archive*.
 
@@ -81,7 +82,7 @@ The dashboard consists of four KPIs, four charts, an interactive year slicer and
 | ---: | ---: | ---: | ---: |
 | 11,127 | 9,235 | 2,264 | 24 |
 
-### Interesting findings
+#### Interesting findings
 
 **Publishing trends**
 
@@ -105,11 +106,13 @@ I thought shorter books would perform better since reading a longer book require
 
 Although this doesn't necessarily mean longer books are better, it was an interesting relationship to discover.
 
-### Current limitations
+<details>
+<summary><strong><h3>Current limitations</strong></h3></summary>
 
 The charts and most KPIs respond to the selected year. However, the total number of authors, mean and median ratings counts, and written observations remain static.
 
 <img src="assets/notepad_and_pencil.png" width="45" align="left">
+</details>
 
 ## Looking Back
 
@@ -127,7 +130,8 @@ I am nowhere near expert level in Excel, but I'm not completely clueless about t
 - The fundamentals of Power Query.
 - How to organise and design dashboard elements.
 
-### What I would do differently
+<details>
+<summary><strong><h3>What I would do differently</strong></h3></summary>
 
 | Area | Improvement |
 | --- | --- |
@@ -139,6 +143,7 @@ I am nowhere near expert level in Excel, but I'm not completely clueless about t
 Despite the amount of time I spent formatting the dashboard, it's probably the aspect I'm most proud of.
 
 I was initially worried that Excel would restrict me to creating something quite corporate-looking. This project showed me that a dashboard can be informative, functional and a little whimsical at the same time.
+</details>
 
 ### Where next?
 
