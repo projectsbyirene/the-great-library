@@ -1,8 +1,7 @@
 <h1 align="center"> The Great Library </h1>
 
-*A Record of the Collection: Books*
+<p align="center"><i>A Record of the Collection: Books</i></p>
 
-**Built with:** Microsoft Excel & Power Query
 
 An interactive dashboard analysing publishing trends, book lengths, ratings and popularity using a book dataset from Kaggle.
 
@@ -10,7 +9,6 @@ An interactive dashboard analysing publishing trends, book lengths, ratings and 
 
 
 
----
 
 <img src="assets/whimsical_book.png" width="45" align="left">
 
@@ -29,7 +27,6 @@ The project was meant to be quite simple. I wanted to practise the basics of dat
 - Create an interactive Excel dashboard.
 - Develop a design resembling an old library record.
 
----
 
 <img src="assets/Magnifying_glass.png" width="45" align="left">
 
@@ -49,18 +46,6 @@ When it came to cleaning the dataset, there were a few mismatches.
 | Books recorded as having zero pages | Categorised them as unknown where relevant. |
 | Large numerical ranges | Grouped values into more manageable categories using formulas. |
 
-```mermaid
-flowchart TD
-    A[Explore the original dataset] --> B[Check for duplicates and missing values]
-    B --> C[Correct misplaced data and encoding errors]
-    C --> D[Identify invalid and inconsistent values]
-    D --> E[Standardise language labels]
-    E --> F[Create numerical categories]
-    D --> G[Power Query: separate authors into rows]
-    G --> H[Trim names and remove duplicates and blanks]
-    F --> I[Data ready for analysis]
-    H --> I
-```
 
 One of the challenges was separating multiple authors. Some books had several authors listed within the same cell, which made analysing individual authors considerably more difficult.
 
@@ -85,7 +70,6 @@ I also used nested IF formulas to categorise page lengths and review counts.
 
 To check my results, I compared the dashboard figures against my PivotTable totals and independently filtered the data to see whether the results matched.
 
----
 
 <img src="assets/data_analysis.png" width="45" align="left">
 
@@ -125,8 +109,6 @@ Although this doesn't necessarily mean longer books are better, it was an intere
 
 The charts and most KPIs respond to the selected year. However, the total number of authors, mean and median ratings counts, and written observations remain static.
 
----
-
 <img src="assets/notepad_and_pencil.png" width="45" align="left">
 
 ## Looking Back
@@ -162,6 +144,7 @@ I was initially worried that Excel would restrict me to creating something quite
 
 I'd like to create another dashboard focused specifically on strengthening my analytical skills, alongside a separate project dedicated to exploring Power Query in more depth.
 
----
+
+Built with:Microsoft Excel & Power Query
 
 Book dataset from Kaggle.
