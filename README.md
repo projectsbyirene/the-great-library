@@ -21,7 +21,7 @@ The project was meant to be quite simple. I wanted to practise the basics of dat
 Before analysing the data, I had to understand what I was actually working with. To do this, I looked at the different columns, filtered information and spent time learning the meaning of terms such as ISBNs.
 
 <details>
-<summary><strong><h3>Cleaning the data</strong></h3></summary>
+<summary><strong><h3> Cleaning the data </h3></strong></summary>
 
 When it came to cleaning the dataset, there were a few mismatches.
 
@@ -75,43 +75,40 @@ The dashboard consists of four KPIs, four charts, an interactive year slicer and
 
 - The number of books published in the dataset peaked between 2005 and 2006.
 
-- The mean ratings count was 17,936 compared to a median of just 745
-
-- 
-The large difference between the mean and the median suggested that a relatively small number of books received disproportionately high numbers of ratings, pulling the mean upwards.
-
-
-- Surprisingly, very long books received higher average ratings. I had expected shorter books to perform better because they require less commitment.
-Most of the dashboard responds to the year slicer, although some statistics and written observations remain fixed.
+- A small number of books received disproportionately high numbers of ratings, pulling the mean upwards.
 
 | Mean ratings count | Median ratings count |
 | ---: | ---: |
 | 17,936.41 | 745 |
 
-The large difference between the mean and the median suggested that a relatively small number of books received disproportionately high numbers of ratings, pulling the mean upwards.
-
 This made the median a more useful representation of how many ratings a typical book received.
+
+- Surprisingly, very long books received higher average ratings. I had expected shorter books to perform better because they require more commitment.
+
+<details>
+<summary><strong>Current limitations</strong></summary>
+
 
 The charts and most KPIs respond to the selected year. However, the total number of authors, mean and median ratings counts, and written observations remain static.
 
-<img src="assets/notepad_and_pencil.png" width="45" align="left">
 </details>
 
-## LOOKING BACK
+<img src="assets/notepad_and_pencil.png" width="45" align="left">
+
+
+### LOOKING BACK
 
 I learned a lot more from doing this project independently than I expected. Without a tutorial to follow, I actually had to think about what I was doing, understand why something wasn't working and find my own solutions.
 
 I am nowhere near expert level in Excel, but I'm not completely clueless about these tools like I was when I started.
 
-### WHAT I LEARNED
+**Some of the skills I've learned along the way**
 
-- How to identify inconsistencies and validate data.
-- How to create, edit and refresh PivotTables.
-- How to change PivotTable data sources.
-- How to categorise data using nested formulas.
-- How to connect slicers to multiple PivotTables.
-- The fundamentals of Power Query.
-- How to organise and design dashboard elements.
+- Cleaning and validating data.
+- Creating, managing and connecting PivotTables and slicers.
+- Categorising data using nested IF formulas.
+- Using Power Query to transform data.
+- Designing interactive Excel dashboards.
 
 <details>
 <summary><strong><h3>What I would do differently</strong></h3></summary>
@@ -128,11 +125,9 @@ Despite the amount of time I spent formatting the dashboard, it's probably the a
 I was initially worried that Excel would restrict me to creating something quite corporate-looking. This project showed me that a dashboard can be informative, functional and a little whimsical at the same time.
 </details>
 
-### WHAT NEXT?
 
 I'd like to create another dashboard focused specifically on strengthening my analytical skills, alongside a separate project dedicated to exploring Power Query in more depth.
 
-
-Built with:Microsoft Excel & Power Query
+Built with: Microsoft Excel & Power Query
 
 Book dataset from Kaggle.
