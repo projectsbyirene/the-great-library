@@ -4,9 +4,6 @@
 
 <img src="assets/dashboard_image.png" width="1000" alt="The Great Library Excel dashboard">
 
-
-
-
 <img src="assets/whimsical_book.png" width="45" align="left">
 
 ### THE IDEA
@@ -18,16 +15,6 @@ When I found a book dataset on Kaggle, I thought it would be fun to analyse the 
 The project was meant to be quite simple. I wanted to practise the basics of data analysis without following a tutorial and see what I could create independently.
 
 <img src="assets/Magnifying_glass.png" width="45" align="left">
-
-### THE PROJECT OBJECTIVES
-
-- Clean and organise the dataset.
-- Explore unique patterns and relationships between different characteristics of books.
-- Create an interactive Excel dashboard.
-- Develop a design resembling an old library record.
-
-
-<img src="assets/checklist2.png" width="45" align="left">
 
 ### BEHIND THE BUILD
 
@@ -52,13 +39,16 @@ One of the challenges was separating multiple authors. Some books had several au
 This was what led me to explore Power Query.
 </details>
 
-### Analysing the data
+### ANALYSING THE DATASET
 
 I created a lot of PivotTables. A lot more than I needed.
 
-I didn't know what I wanted to investigate, so I looked at different aspects of the dataset before deciding what was interesting enough to include in the dashboard.
+I didn't know what I wanted to investigate, so I explored different aspects of the dataset before deciding what to include. 
 
-I used nested IF formulas to categorise numerical values, such as the number of ratings a book received.
+I also used nested IF formulas to categorise page lengths, ratings and review counts.
+
+<details>
+<summary><h5> Nested IF formula: </summary></h5>
 
 ```excel
 =IF(I3<=100,"A. 0-100",
@@ -66,15 +56,14 @@ IF(I3<=1000,"B. 101-1,000",
 IF(I3<=10000,"C. 1,001-10,000",
 IF(I3<=100000,"D. 10,001-100,000","E. 100,001+"))))
 ```
-
-I also used nested IF formulas to categorise page lengths and review counts.
-
-To check my results, I compared the dashboard figures against my PivotTable totals and independently filtered the data to see whether the results matched.
+</details>
+  
+To check my results, I compared the dashboard figures against my PivotTables and filtered the original data.
 
 
 <img src="assets/data_analysis.png" width="45" align="left">
 
-### The Finished Product
+### THE FINISH
 
 The dashboard consists of four KPIs, four charts, an interactive year slicer and a section called *Notes from the Archive*.
 
@@ -82,13 +71,18 @@ The dashboard consists of four KPIs, four charts, an interactive year slicer and
 | ---: | ---: | ---: | ---: |
 | 11,127 | 9,235 | 2,264 | 24 |
 
-#### Interesting findings
+#### A few things I found interesting
 
-**Publishing trends**
+- The number of books published in the dataset peaked between 2005 and 2006.
 
-There was a particularly noticeable spike in the number of books published between 2005 and 2006 within the dataset.
+- The mean ratings count was 17,936 compared to a median of just 745
 
-**Popularity and ratings**
+- 
+The large difference between the mean and the median suggested that a relatively small number of books received disproportionately high numbers of ratings, pulling the mean upwards.
+
+
+- Surprisingly, very long books received higher average ratings. I had expected shorter books to perform better because they require less commitment.
+Most of the dashboard responds to the year slicer, although some statistics and written observations remain fixed.
 
 | Mean ratings count | Median ratings count |
 | ---: | ---: |
@@ -98,29 +92,18 @@ The large difference between the mean and the median suggested that a relatively
 
 This made the median a more useful representation of how many ratings a typical book received.
 
-**Book length and average rating**
-
-Something that I found surprising was that very long books received higher average ratings.
-
-I thought shorter books would perform better since reading a longer book requires a lot more commitment, and some readers may not even finish them.
-
-Although this doesn't necessarily mean longer books are better, it was an interesting relationship to discover.
-
-<details>
-<summary><strong><h3>Current limitations</strong></h3></summary>
-
 The charts and most KPIs respond to the selected year. However, the total number of authors, mean and median ratings counts, and written observations remain static.
 
 <img src="assets/notepad_and_pencil.png" width="45" align="left">
 </details>
 
-## Looking Back
+## LOOKING BACK
 
 I learned a lot more from doing this project independently than I expected. Without a tutorial to follow, I actually had to think about what I was doing, understand why something wasn't working and find my own solutions.
 
 I am nowhere near expert level in Excel, but I'm not completely clueless about these tools like I was when I started.
 
-### What I learned
+### WHAT I LEARNED
 
 - How to identify inconsistencies and validate data.
 - How to create, edit and refresh PivotTables.
@@ -145,7 +128,7 @@ Despite the amount of time I spent formatting the dashboard, it's probably the a
 I was initially worried that Excel would restrict me to creating something quite corporate-looking. This project showed me that a dashboard can be informative, functional and a little whimsical at the same time.
 </details>
 
-### Where next?
+### WHAT NEXT?
 
 I'd like to create another dashboard focused specifically on strengthening my analytical skills, alongside a separate project dedicated to exploring Power Query in more depth.
 
