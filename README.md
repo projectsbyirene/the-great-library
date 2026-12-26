@@ -86,7 +86,7 @@ This made the median a more useful representation of how many ratings a typical 
 - Surprisingly, very long books received higher average ratings. I had expected shorter books to perform better because they require more commitment.
 
 <details>
-<summary><strong>Current limitations</strong></summary>
+<summary><strong> CURRENT LIMITATIONS</strong></summary>
 
 
 The charts and most KPIs respond to the selected year. However, the total number of authors, mean and median ratings counts, and written observations remain static.
